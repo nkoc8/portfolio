@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mikołaj portfolio</title>
+<meta name="claude:search" content="Dark purple one-page portfolio of a Unity gameplay and UI programmer who also edits video. Has an intro with bio, a skills section with education, skills and tool icons, and a project list with a details popup and screenshot gallery. Pixel-style headings with violet and orange accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;500;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+
+:root{
+  --bg:#241b3a;
+  --panel:#160f29;
+  --line:#8b5cf6;
+  --text:#efeaf8; 
+  --muted:#aaa0c4;
+  --blue:#8b5cf6;
+  --orange:#f97316;
+  --font-title:"Press Start 2P",system-ui,sans-serif;
+  --font-body:"Poppins",system-ui,sans-serif;
+  --font-hand:"Patrick Hand",cursive;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6}
+h1,h2,h3{font-family:var(--font-title);font-weight:400;letter-spacing:.02em;text-wrap:balance;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-family:var(--font-title);font-size:.6rem;text-decoration:none;border:2px solid transparent;cursor:pointer;color:#fff}
+.btn.blue{background:var(--blue)}
+.btn.dark{background:var(--panel);border-color:#4a3a70}
+.btn.orange{background:var(--orange)}
+.btn:hover{filter:brightness(1.15)}
+.tag{display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:6px;background:#3a2c5c;color:var(--muted)}
+.note{font-size:.72rem;color:var(--orange);margin:0 0 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(22,15,41,.92);border-bottom:2px solid #3a2c5c}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+header strong{font-family:var(--font-title);font-weight:400;font-size:.8rem}
+header nav{display:flex;gap:18px;font-size:.9rem}
+header nav a{text-decoration:none;color:var(--muted)}
+header nav a:hover{color:#fff}
+</style>
+<header>
+  <div class="wrap">
+    <strong>NIKOLAI KOCINIEWSKI</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<style>
+#about{padding:56px 0 48px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hi{font-family:var(--font-hand);font-size:1.5rem;color:var(--orange);margin:0}
+.hero h1{font-size:clamp(1.4rem,5vw,2.4rem);line-height:1.3;margin:6px 0 12px}
+.role{font-family:var(--font-hand);font-size:1.4rem;color:var(--orange);margin:0 0 14px}
+.hero p.bio{max-width:56ch;margin:0 0 12px;color:#d6cdea}
+.hero .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+</style>
+<section id="about">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="hi">hi, this is</p>
+        <h1>NIKOLAI</h1>
+        <p class="role">Unity Developer, Video Editor</p>
+        <p class="bio">Gameplay and UI programmer specializing in Unity C# and Adobe After Effects. I build game mechanics, menus and interfaces, and I make trailers, promotion videos and gameplay videos for my own projects.</p>
+        <p class="bio">Final year Game Development student with a passion for making and playing video games.</p>
+        <div class="buttons">
+          <a class="btn blue" href="#projects">View projects</a>
+          <a class="btn dark" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <div class="panel tools">
+
+        <h3>Core tools</h3>
+        <div class="row">
+          <div class="tool"><i class="devicon-unity-plain colored"></i>Unity</div>
+          <div class="tool"><i class="devicon-csharp-plain colored"></i>C#</div>
+          <div class="tool"><i><span>Vg</span><img class="auto-ext" data-base="images/VEGAS_Pro_icon" alt="Sony Vegas Pro 18"></i>Sony Vegas Pro 18</div>
+          <div class="tool"><i class="devicon-aftereffects-plain colored"></i>After Effects</div>
+          <div class="tool"><i class="devicon-github-original colored"></i>GitHub</div>
+        </div>
+        <h3>Secondary tools</h3>
+        <div class="row small">
+          <div class="tool"><i><span>Fm</span><img class="auto-ext" data-base="images/fmod" alt="FMOD"></i>FMOD</div>
+          <div class="tool"><i><span>Tw</span><img class="auto-ext" data-base="images/dotween" alt="DOTween"></i>DOTween</div>
+          <div class="tool"><i><span>Gk</span><img class="auto-ext" data-base="images/gitkraken_logo" alt="GitKraken"></i>GitKraken</div>
+          <div class="tool"><i class="devicon-gitlab-plain colored"></i>GitLab</div>
+          <div class="tool"><i class="devicon-figma-plain colored"></i>Figma</div>
+          <div class="tool"><i class="devicon-jira-plain colored"></i>Jira</div>
+          <div class="tool"><i><span>Cl</span><img class="auto-ext" data-base="images/claude" alt="Claude"></i>Claude</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#skills{padding:48px 0}
+#skills h2,#projects h2{font-size:clamp(1.2rem,3.5vw,1.8rem);line-height:1.3;margin-bottom:6px}
+.sub{color:var(--blue);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 24px}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:22px}
+.panel h3{font-size:.75rem;line-height:1.5;margin-bottom:14px}
+.panel h3 + .entry,.panel .entry + h3{margin-top:0}
+.entry{padding-left:12px;border-left:3px solid var(--orange);margin-bottom:14px}
+.entry small{display:block;color:var(--blue);font-size:.7rem}
+.entry b{display:block;font-size:.9rem;font-weight:500}
+.entry span{color:var(--muted);font-size:.8rem}
+.panel .gap{margin-top:26px}
+.stickers{display:flex;flex-direction:column;gap:12px}
+.sticker{font-family:var(--font-title);font-size:.55rem;line-height:1.6;text-align:center;padding:14px 10px;border-radius:8px;text-transform:uppercase}
+.sticker:nth-child(1){background:var(--blue)}
+.sticker:nth-child(2){background:#fff;color:#160f29}
+.sticker:nth-child(3){background:var(--orange)}
+.sticker:nth-child(4){background:#fff;color:#160f29}
+.sticker:nth-child(5){background:var(--blue)}
+.tools h3{text-align:center;margin-bottom:16px}
+.tools .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:28px}
+.tool{width:76px;text-align:center;font-size:.7rem;color:var(--muted)}
+.tool i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 6px;border-radius:12px;background:#f1eafc;color:#160f29;font-style:normal;font-family:var(--font-title);font-size:.7rem}
+.tool i{overflow:hidden}
+.tool i>*{grid-area:1/1}
+.tool i img{width:100%;height:100%;object-fit:cover}
+.tools .small .tool i{width:44px;height:44px;font-size:.6rem}
+.tool i[class*="devicon-"]{font-family:"devicon"!important;font-size:2rem}
+.tools .small .tool i[class*="devicon-"]{font-size:1.6rem}
+@media (max-width:900px){.skills-grid{grid-template-columns:1fr}}
+</style>
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">What I work with</p>
+    <div class="skills-grid">
+
+      <div class="panel">
+        <h3>Education</h3>
+        <div class="entry"><small>2024 - 2027</small><b>Bachelor's Degree in Game Development</b><span>Collegium Da Vinci University in Poznań</span></div>
+        <div class="entry"><small>2026 - 2027</small><b>Internship as a C# programmer</b><span>Marek Laufer Environment Design</span></div>
+        <h3 class="gap">Certifications</h3>
+        <div class="entry"><small>2026</small><b>AI for software development</b><span>GitKraken Learn</span></div>
+        <div class="entry"><small>2020</small><b>Finalist of the 1st National Language Olympiad</b><span>The Poznan College of Modern Languages</span></div>
+      </div>
+
+      <div class="panel">
+        <h3>Technical skills</h3>
+        <div class="stickers">
+          <div class="sticker">Gameplay programming</div>
+          <div class="sticker">UI design &amp; implementation</div>
+          <div class="sticker">Video editing</div>
+          <div class="sticker">Audio editing</div>
+          <div class="sticker">Rapid prototyping</div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<style>
+#projects{padding:48px 0 72px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{font-family:var(--font-title);font-size:.5rem;padding:8px 12px;border-radius:999px;background:var(--panel);color:var(--text);border:2px solid #4a3a70;cursor:pointer}
+.filters button:hover{border-color:var(--orange)}
+.filters button.on{background:var(--blue);border-color:var(--blue)}
+.project[hidden]{display:none}
+.empty{color:var(--muted);font-size:.9rem}
+.empty[hidden]{display:none}
+.project{display:grid;grid-template-columns:200px 1fr auto;gap:20px;align-items:center;width:100%;text-align:left;color:inherit;font:inherit;background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer}
+.project:hover{border-color:var(--orange)}
+.thumb{aspect-ratio:16/10;border-radius:10px;background:linear-gradient(135deg,#43237f,#5b2fa8);overflow:hidden;display:grid;place-items:center;font-family:var(--font-title);font-size:.55rem;line-height:1.6;color:#160f29;text-align:center;padding:8px}
+.thumb>*{grid-area:1/1}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.project h3{font-size:.8rem;line-height:1.5;margin:8px 0}
+.project p{margin:0 0 8px;color:#d6cdea;font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.date{font-size:.72rem;color:var(--muted);margin-left:4px}
+.links{display:flex;flex-direction:column;gap:8px;align-self:end}
+.links .btn{font-size:.55rem;padding:8px 14px;text-align:center}
+.btn.itch{background:#fa5c5c}
+.btn.yt{background:#e11d1d}
+@media (max-width:760px){.project{grid-template-columns:1fr}.links{flex-direction:row}}
+
+dialog{width:min(720px,calc(100% - 32px));max-height:88vh;background:var(--panel);color:var(--text);border:3px solid var(--line);border-radius:18px;padding:0;overflow:auto}
+dialog::backdrop{background:rgba(10,5,20,.78)}
+.dlg-top{padding:28px 28px 8px}
+.dlg-top h2{font-size:1.1rem;line-height:1.4;margin:12px 0}
+.dlg-body{padding:8px 28px 28px}
+.dlg-body h3{font-size:.7rem;line-height:1.5;margin:22px 0 8px}
+.dlg-body ul{margin:0;padding-left:20px;color:#d6cdea}
+.dlg-body li{margin-bottom:6px}
+.dlg-body a{color:var(--orange)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.shot{margin:0;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,#43237f,#5b2fa8);display:grid;place-items:center;font-family:var(--font-title);font-size:.5rem;text-align:center}
+.shot>*{grid-area:1/1}
+.shot img{width:100%;height:100%;object-fit:cover}
+@media (max-width:520px){.gallery{grid-template-columns:1fr}}
+.close{float:right;margin:16px 16px 0 0;background:#3a2c5c;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-family:var(--font-title);font-size:.5rem;cursor:pointer}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Work &amp; experiments</p>
+
+    <div class="filters" aria-label="Filter projects by tag">
+      <button type="button" class="on" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="unity" aria-pressed="false">Unity</button>
+      <button type="button" data-filter="unreal-engine" aria-pressed="false">Unreal Engine</button>
+      <button type="button" data-filter="vr" aria-pressed="false">VR</button>
+      <button type="button" data-filter="multiplayer" aria-pressed="false">Multiplayer</button>
+      <button type="button" data-filter="3d" aria-pressed="false">3D</button>
+      <button type="button" data-filter="2d" aria-pressed="false">2D</button>
+    </div>
+
+    <article class="project" id="open-project" data-tags="unity 3d cozy adventure" tabindex="0" role="button" aria-haspopup="dialog">
+      <div class="thumb"><span>PROJECT<br>SCREENSHOT</span><img class="auto-ext" data-base="images/ameowzon_logo" alt="Ameowzon Delivery screenshot"></div>
+      <div>
+        <div class="meta"><span class="tag">Unity</span><span class="tag">3D</span><span class="tag">Cozy</span><span class="tag">Adventure</span><span class="date">April - June 2026</span></div>
+        <h3>Ameowzon Delivery</h3>
+        <p>A cozy 3D delivery adventure game where the player controls a cat tasked with delivering 5 packages across a neighborhood. The project focuses on an interactive pick up and drop off system, waypoint navigation, and quest progression tracking. Made in Unity using C#.</p>
+      </div>
+      <div class="links">
+        <a class="btn itch" href="https://fy8drr.itch.io/ameowzon-delivery" target="_blank" rel="noopener" onclick="event.stopPropagation()">Play</a>
+        <a class="btn yt" href="https://youtu.be/6QwJkeH7cNI" target="_blank" rel="noopener" onclick="event.stopPropagation()">Watch</a>
+      </div>
+    </article>
+    <p class="empty" id="no-projects" hidden>No projects with this tag yet.</p>
+  </div>
+</section>
+
+<dialog id="project-dialog" aria-labelledby="dlg-title">
+  <button class="close" type="button" id="close-project">Close</button>
+  <div class="dlg-top">
+    <div class="meta"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">UI</span><span class="tag">3D</span></div>
+    <h2 id="dlg-title">Ameowzon Delivery</h2>
+    <p style="color:var(--muted);margin:0">April - June 2026 &middot; Private project</p>
+  </div>
+  <div class="dlg-body">
+    <p><b>Role:</b> Gameplay and UI programmer, 2d artist, Level designer, Gameplay engineer<br>
+       <b>Links:</b> <a href="https://fy8drr.itch.io/ameowzon-delivery" target="_blank" rel="noopener">itch.io</a> &middot; <a href="https://youtu.be/6QwJkeH7cNI" target="_blank" rel="noopener">Gameplay video</a></p>
+
+    <h3>About the project</h3>
+    <p style="color:#d6cdea">A game I made for a university project about my cat. I used 3d assets made by Kenney and focused on using DOTween for implementing animations.</p>
+
+    <h3>What I did</h3>
+    <ul>
+      <li><b>Core gameplay loop:</b> Engineered a responsive 3D character controller combined with an interactive pickup and drop-off system, allowing players to traverse the neighborhood, go over obstacles, and deliver 5 packages to designated target zones.</li>
+      <li><b>DOTween animations:</b> Implemented smooth animations for UI feedback using the DOTween plugin. Integrated Kenney's animations with this plugin.</li>
+      <li><b>NPC AI:</b> Programmed autonomous AI for neighborhood NPCs using Unity's NavMesh system to patrol across the entire map, navigating around obstacles and adding dynamic life to the environment.</li>
+      <li><b>UI:</b> Designed custom 2D UI assets for the main menu, in-game objective prompts, celebratory completion banners and victory screen.</li>
+    </ul>
+
+    <h3>Screenshots</h3>
+    <div class="gallery">
+      <figure class="shot"><span>SCREENSHOT 1</span><img class="auto-ext" data-base="images/ameowzon_gameplay_1" alt="Ameowzon Delivery gameplay, screenshot 1"></figure>
+      <figure class="shot"><span>SCREENSHOT 2</span><img class="auto-ext" data-base="images/ameowzon_gameplay_2" alt="Ameowzon Delivery gameplay, screenshot 2"></figure>
+      <figure class="shot"><span>SCREENSHOT 3</span><img class="auto-ext" data-base="images/ameowzon_gameplay_3" alt="Ameowzon Delivery gameplay, screenshot 3"></figure>
+      <figure class="shot"><span>SCREENSHOT 4</span><img class="auto-ext" data-base="images/ameowzon_gameplay_4" alt="Ameowzon Delivery gameplay, screenshot 4"></figure>
+    </div>
+  </div>
+</dialog>
+
+<section id="contact" style="padding:0 0 48px">
+  <div class="wrap"><p class="note">Contact section: to be added.</p></div>
+</section>
+
+</main>
+
+<script>
+var openBtn = document.getElementById('open-project');
+var dialog  = document.getElementById('project-dialog');
+var closeBtn = document.getElementById('close-project');
+
+openBtn.addEventListener('click', function () { dialog.showModal(); });
+
+openBtn.addEventListener('keydown', function (e) {
+  if (e.target === openBtn && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); dialog.showModal(); }
+});
+
+closeBtn.addEventListener('click', function () { dialog.close(); });
+
+dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+
+var extensions = ['png', 'jpg', 'jpeg', 'webp', 'svg', 'PNG', 'JPG', 'JPEG'];
+
+document.querySelectorAll('img.auto-ext').forEach(function (img) {
+  var attempt = 0;
+
+  function tryNext() {
+    if (attempt >= extensions.length) { img.remove(); return; }
+    img.src = img.dataset.base + '.' + extensions[attempt];
+    attempt = attempt + 1;
+  }
+
+  img.addEventListener('error', tryNext);
+
+  img.addEventListener('load', function () {
+    var placeholder = img.parentElement.querySelector('span');
+    if (placeholder) { placeholder.remove(); }
+  });
+
+  tryNext();
+});
+
+var filterButtons = document.querySelectorAll('.filters button');
+var allProjects = document.querySelectorAll('.project');
+var emptyMessage = document.getElementById('no-projects');
+
+filterButtons.forEach(function (button) {
+  button.addEventListener('click', function () {
+    var chosen = button.dataset.filter;
+
+    filterButtons.forEach(function (b) {
+      b.classList.remove('on');
+      b.setAttribute('aria-pressed', 'false');
+    });
+    button.classList.add('on');
+    button.setAttribute('aria-pressed', 'true');
+
+    var shown = 0;
+    allProjects.forEach(function (project) {
+      var tags = project.dataset.tags.split(' ');
+      var matches = (chosen === 'all') || tags.includes(chosen);
+      project.hidden = !matches; 
+      if (matches) { shown = shown + 1; }
+    });
+
+    emptyMessage.hidden = (shown > 0);
+  });
+});
+</script>
+</body>
+</html>
